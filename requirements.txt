@@ -1,5 +1,4 @@
-numpy>=1.24
-pandas>=2.0
-plotly>=5.18
 streamlit>=1.30
-pytest>=7.0   # 選用；測試也可用 python -m unittest 執行
+pandas>=2.0
+numpy>=1.24
+plotly>=5.18
